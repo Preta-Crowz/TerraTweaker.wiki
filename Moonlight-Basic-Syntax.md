@@ -5,7 +5,7 @@ One expressions means modify one recipe.
 ## Get Mod
 Moonlight uses `@` to get any mod.
 Get with "Vanilla" for get Vanilla Terraria.
-### Usable
+### Usage
 ```
 @ModName
 ```
@@ -20,7 +20,7 @@ Get with "Vanilla" for get Vanilla Terraria.
 Get item, tiles requires mod first.
 If mod is exist, use `:` for get item, `$` for tile.
 You can multiple items by `*Int`.
-### Usable
+### Usage
 ```
 @ModName:Item
 @ModName$Tile
@@ -34,7 +34,7 @@ You can multiple items by `*Int`.
 
 ## Add new Recipe
 You can create new recipe with add recipe object on script. You don't need to add register, any mods, etc.
-### Usable
+### Usage
 ```
 recipe(Item result, Item[] ingredients, Tile[] requirements)
 ```
@@ -47,4 +47,15 @@ recipe(@Vanilla:Meowmere,
 recipe(@Vanilla:WoodenSword,
     [@Vanilla:DirtBlock, @Vanilla:Emerald, @Vanilla:Chain*10],
     [@Vanilla$WorkBenches, @Vanilla$Furnaces]);
+```
+
+## Remove item recipe
+Currently this function doesn't support filter and you will remove all recipe of item.
+### Usage
+```
+remove(Item target)
+```
+### Example
+```
+remove(@Vanilla:IronBar)
 ```
