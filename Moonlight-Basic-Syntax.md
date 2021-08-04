@@ -4,14 +4,14 @@ One expressions means modify one recipe.
 
 ## Get Mod
 Moonlight uses `@` to get any mod.
-Get with "Vanilla" for get Vanilla Terraria.
+Get with "Terraria" for get Vanilla Terraria.
 ### Usage
 ```
 @ModName
 ```
 ### Example
 ```
-@Vanilla
+@Terraria
 @CalamityMod
 @FargowiltasSouls
 ```
@@ -27,7 +27,7 @@ You can multiple items by `*Int`.
 ```
 ### Example
 ```
-@Vanilla:WormFood
+@Terraria:WormFood
 @CalamityMod:MirrorBlade*3
 @MagicStorage$StorageHeart
 ```
@@ -40,13 +40,13 @@ recipe(Item result, Item[] ingredients, Tile[] requirements)
 ```
 ### Example
 ```
-recipe(@Vanilla:Meowmere,
-    [@Vanilla:DirtBlock, @Vanilla:Ruby, @Vanilla:Chain*10],
-    [@Vanilla$WorkBenches, @Vanilla$Furnaces]);
+recipe(@Terraria:Meowmere,
+    [@Terraria:DirtBlock, @Terraria:Ruby, @Terraria:Chain*10],
+    [@Terraria$WorkBenches, @Terraria$Furnaces]);
 
-recipe(@Vanilla:WoodenSword,
-    [@Vanilla:DirtBlock, @Vanilla:Emerald, @Vanilla:Chain*10],
-    [@Vanilla$WorkBenches, @Vanilla$Furnaces]);
+recipe(@Terraria:WoodenSword,
+    [@Terraria:DirtBlock, @Terraria:Emerald, @Terraria:Chain*10],
+    [@Terraria$WorkBenches, @Terraria$Furnaces]);
 ```
 
 ## Remove item recipe
@@ -57,5 +57,5 @@ remove(Item target)
 ```
 ### Example
 ```
-remove(@Vanilla:IronBar)
+remove(@Terraria:IronBar)
 ```
