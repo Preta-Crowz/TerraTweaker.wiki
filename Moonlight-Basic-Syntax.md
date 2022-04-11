@@ -1,6 +1,19 @@
 # Basics
-Moonlight will parse after split scripts with semocolon(;) and you need to add semicolons after one expression.
+Moonlight will parse after split scripts with semicolon(;) and you need to add semicolons after one expression.
 One expressions means modify one recipe.
+
+## Conditions
+Start line with `#` will parse that line as condition.
+There's only one condition for now but more will added future.
+If condition doesn't mat, mod will not parse lines below.
+### Usage
+```
+#Condition:Target
+```
+### Example
+```
+#HasMod:CalamityMod
+```
 
 ## Get Mod
 Moonlight uses `@` to get any mod.
